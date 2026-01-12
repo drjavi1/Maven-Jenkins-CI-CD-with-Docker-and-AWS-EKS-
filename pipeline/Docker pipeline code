@@ -6,7 +6,7 @@ pipeline {
   stages {
     stage('Clone') {
       steps {
-        git credentialsId: 'github-cred', url: 'https://github.com/drjavi1/Maven-Jenkins-CI-CD-with-Docker-and-AWS-EKS-.git'
+        git credentialsId: 'github-creds', url: 'https://github.com/drjavi1/Maven-Jenkins-CI-CD-with-Docker-and-AWS-EKS-.git'
       }
     }
     stage('Maven Build') {
